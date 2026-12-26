@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "three": "^0.160.1"
+  },
+  "name": "eit-campus",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node check.cjs"
+  },
+  "private": true,
+  "license": "MIT"
+}

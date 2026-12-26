@@ -1,0 +1,15 @@
+node_modules/
+dist/
+app.js
+*.glb
+*.log
+.env*
+*.dwg
+*.dxf
+*.rvt
+*.zip
+*.blend*
+*.bak
+.shots/
+
+/*.png

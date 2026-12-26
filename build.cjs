@@ -1,0 +1,6 @@
+const fs = require('node:fs')
+const {buildSync} = require('esbuild')
+buildSync({entryPoints:['main.js'],bundle:true,minify:true,outfile:'app.js'})
+fs.mkdirSync('dist',{recursive:true})
+for(const name of ['index.html','app.js','sites.js','THREE-LICENSE.txt','LICENSE']) fs.copyFileSync(name,'dist/'+name)
+fs.writeFileSync('dist/.nojekyll','')
